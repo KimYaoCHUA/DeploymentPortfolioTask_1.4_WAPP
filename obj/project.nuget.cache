@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "LtDDFQ90iIw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kimya\\source\\repos\\SWE40006-Software Deployment and Evolution\\WAPP_Task1.4\\WAPP_Task1.4.wapproj",
+  "expectedPackageFiles": [
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages\\microsoft.windows.sdk.buildtools\\10.0.26100.1742\\microsoft.windows.sdk.buildtools.10.0.26100.1742.nupkg.sha512"
+  ],
+  "logs": []
+}

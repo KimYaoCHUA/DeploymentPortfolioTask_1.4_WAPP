@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+	Uri="https://105197062.com/WAPP_Task1.4.appinstaller"
+	Version="1.0.1.0" xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2">
+	<MainBundle
+		Name="78f7fea0-a89b-4ebf-852f-e3a4feecba2b"
+		Version="1.0.1.0"
+		Publisher="CN=kimyao"
+		Uri="https://105197062.com/WAPP_Task1.4_1.0.1.0_Debug_Test/WAPP_Task1.4_1.0.1.0_AnyCPU_Debug.msixbundle" />
+	<UpdateSettings>
+		<OnLaunch
+			HoursBetweenUpdateChecks="0" />
+	</UpdateSettings>
+</AppInstaller>
